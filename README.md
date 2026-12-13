@@ -1,4 +1,4 @@
-[![Vitesse: the comfort of Express, the speed of Rust](https://raw.githubusercontent.com/maxlestage/Vitesse/master/site/assets/og-image.png)](https://vitesse-f16135654c3d.herokuapp.com/)
+[![Vitesse: the comfort of Express, the speed of Rust](https://raw.githubusercontent.com/maxlestage/Vitesse/master/site/assets/og-image.png)](https://vitesse-6iu6.onrender.com/)
 
 **English** · [Français](README.fr.md) · [Español](README.es.md)
 
@@ -276,7 +276,7 @@ app.get("/clock", |_| async {
 
 ## Documentation
 
-- **Website**: https://vitesse-f16135654c3d.herokuapp.com/en/docs/
+- **Website**: https://vitesse-6iu6.onrender.com/en/docs/
 - **In this repository**: [docs/en/README.md](docs/en/README.md), from
   [your first app](docs/en/first-app.md) to
   [going to production](docs/en/production.md), including a guide for
@@ -373,11 +373,11 @@ docker build -t vitesse-demo . && docker run --rm -p 8080:8080 vitesse-demo
 The [`site/`](site) folder contains the project's website, in English,
 French and Spanish, with the documentation of [`docs/`](docs). It is served
 by Vitesse itself: the server is a Vitesse app whose pages are written with
-[Active](https://active-c1883a966650.herokuapp.com/) (server-rendered, with
+[Active](https://active-w461.onrender.com/) (server-rendered, with
 complete SEO tags), and the interactive parts are active islands compiled to
 WebAssembly. It is a Progressive Web App: it can be installed on a phone's
 home screen and keeps working offline. It is served by Heroku only, at
-<https://vitesse-f16135654c3d.herokuapp.com/>. The `Site` workflow checks it, builds its browser code and
+<https://vitesse-6iu6.onrender.com/>. The `Site` workflow checks it, builds its browser code and
 checks that it can still be exported to static files.
 
 ```sh
@@ -452,4 +452,4 @@ to the author, as the license states.
 ## Credits
 
 Designed and developed by Maxime Nathan Lestage,
-as part of one family of Rust projects: [Active](https://active-c1883a966650.herokuapp.com/), [Vitesse](https://vitesse-f16135654c3d.herokuapp.com/), [Securite](https://securite-2db4c1994be7.herokuapp.com/), [Memoire](https://memoire-7f4525f1fdaf.herokuapp.com/), [Nuage DB](https://github.com/maxlestage/Nuage) and [Paquets](https://paquets-90dfc06b6fea.herokuapp.com/).
+as part of one family of Rust projects: [Active](https://active-w461.onrender.com/), [Vitesse](https://vitesse-6iu6.onrender.com/), [Securite](https://securite-kzei.onrender.com/), [Memoire](https://memoire-fxo6.onrender.com/), [Nuage DB](https://github.com/maxlestage/Nuage) and [Paquets](https://paquets.onrender.com/).

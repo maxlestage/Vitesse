@@ -1,6 +1,6 @@
 # Documentación de Vitesse
 
-Todo lo que necesitas para crear aplicaciones web rápidas con Vitesse, el framework al estilo de Express.js para Rust: desde tu primera ruta hasta el despliegue en producción. También puedes leer estas páginas en el sitio web: https://vitesse-f16135654c3d.herokuapp.com/es/docs/
+Todo lo que necesitas para crear aplicaciones web rápidas con Vitesse, el framework al estilo de Express.js para Rust: desde tu primera ruta hasta el despliegue en producción. También puedes leer estas páginas en el sitio web: https://vitesse-6iu6.onrender.com/es/docs/
 
 ## Primeros pasos
 
@@ -51,4 +51,4 @@ Todo lo que necesitas para crear aplicaciones web rápidas con Vitesse, el frame
 
 - Referencia de la API generada a partir del código fuente: https://docs.rs/vitesse
 - Código fuente, issues y ejemplos: https://github.com/maxlestage/Vitesse
-- También disponible en [inglés](https://vitesse-f16135654c3d.herokuapp.com/en/docs/) y en [francés](https://vitesse-f16135654c3d.herokuapp.com/fr/docs/).
+- También disponible en [inglés](https://vitesse-6iu6.onrender.com/en/docs/) y en [francés](https://vitesse-6iu6.onrender.com/fr/docs/).

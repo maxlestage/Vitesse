@@ -351,8 +351,8 @@ or actix-web"):
   one-click deployment to Heroku.
 - A 100% Rust repository: the website and the benchmark runner
   (`bench/runner`) are Rust.
-- The website (https://vitesse-f16135654c3d.herokuapp.com/) is served by Vitesse
-  itself and written with [Active](https://active-c1883a966650.herokuapp.com/):
+- The website (https://vitesse-6iu6.onrender.com/) is served by Vitesse
+  itself and written with [Active](https://active-w461.onrender.com/):
   pages rendered on the server with complete SEO tags, interactive parts
   hydrated as WebAssembly islands, real addresses per language (`/en/`,
   `/fr/docs/routing/`…, the old `#/docs/…` links lead to them), the
